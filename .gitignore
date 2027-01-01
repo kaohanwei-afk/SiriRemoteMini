@@ -1,0 +1,51 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved.tmp
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.profraw
+
+# Build products
+build/
+dist/
+*.app/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Local diagnostics, backups and user data
+diagnostics/
+backups/
+screenshots/
+*.log
+*.bak
+*.tmp
+config.json
+
+# Signing material and local environment
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
