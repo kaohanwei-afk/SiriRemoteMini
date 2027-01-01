@@ -14,7 +14,7 @@
 
 ### 網頁式下拉：直覺式滑動捲動
 
-要瀏覽網頁或其他可捲動的內容時，**把手指放在遙控器觸控面的右側邊緣，再往上或往下滑動**。網頁式下拉採直覺式操作：本程式會依照手指上下移動的方向和距離，送出連續的像素級捲動事件，不必一直按方向鍵。滑得多就捲得多，手指停止或抬起就停止；抬起後不會有慣性捲動。這是單純的捲動功能，不會觸發瀏覽器的「下拉重新整理」。
+要瀏覽網頁或其他可捲動的內容時，**把手指放在遙控器觸控面的右側邊緣，再往上或往下滑動**。網頁式下拉採直覺式操作：本程式會依照手指上下移動的方向和距離，送出連續的像素級捲動事件，不必一直按方向鍵。滑得多就捲得多，手指停止或抬起就停止；抬起後不會有慣性捲動。預設為自然捲動：手指向下滑動會把頁面內容往下拉，捲回上方的內容；手指向上滑動，頁面內容會跟著往上移，顯示下方的內容。這是單純的捲動功能，不會觸發瀏覽器的「下拉重新整理」。
 
 ```text
 遙控器觸控面（上方朝前）
@@ -154,8 +154,7 @@ BUILD_DIR=/tmp/siri-build DIST_DIR=/tmp/siri-dist ./build_app.sh
 
 ## 授權
 
-<!-- 授權待作者決定，目前計畫使用 MIT License。公開前請加入 LICENSE 檔並更新本段。 -->
-授權尚未決定，待作者確認後補上 `LICENSE` 檔。
+本專案採用 MIT License，詳見 `LICENSE`。
 
 ---
 
@@ -164,11 +163,11 @@ BUILD_DIR=/tmp/siri-build DIST_DIR=/tmp/siri-dist ./build_app.sh
 SiriRemoteMini is a macOS menu bar app that lets an Apple TV Siri Remote control a Mac.
 
 - **Cursor and clicks:** Start a swipe in the center or left part of the touch surface to move the cursor. Click the touch surface to left-click; hold and move to drag.
-- **Scrolling:** Scroll by **starting a single-finger swipe on the right edge of the remote's touch surface** (the rightmost 20% by default) and moving up or down. The page scrolls continuously in proportion to the finger movement. Lift your finger and start again elsewhere to switch between scrolling and moving the cursor. There is no momentum scrolling or pull-to-refresh.
+- **Scrolling:** Scroll by **starting a single-finger swipe on the right edge of the remote's touch surface** (the rightmost 20% by default) and moving up or down. The page scrolls continuously in proportion to the finger movement. Lift your finger and start again elsewhere to switch between scrolling and moving the cursor. By default, swiping up moves the content up to show what is further down the page, and swiping down returns toward the top. There is no momentum scrolling or pull-to-refresh.
 - **Supported remotes:** The code supports the 1st, 2nd, 3rd and 4th generation Siri Remote. **In actual use, the 4th generation feels the best.** The 1st and 3rd generations were also used; the 1st generation takes longer to respond after sleep. The 2nd generation has not been tested on real hardware.
 - **Microphone:** The Siri button only opens macOS Siri. The remote's microphone is not used.
 - **Idle stop:** After 3 minutes without touch or button activity, the touch stream stops to save battery. Pressing a mapped physical button resumes it.
 - **Requirements:** macOS 13 or later (tested on an Apple silicon Mac mini running macOS 27.3.1). Pair the remote over Bluetooth, then grant **Accessibility** and **Input Monitoring** permissions.
 - **Build:** Run `./build_app.sh`, then copy `dist/SiriRemoteMini.app` to `/Applications`. The build uses ad-hoc signing by default; set `SIGN_IDENTITY` and `BUNDLE_ID` to customize signing and the placeholder bundle identifier `com.example.SiriRemoteMini`.
 - **Disclaimer:** This project is not affiliated with or endorsed by Apple Inc.
-- **License:** To be determined.
+- **License:** MIT (see `LICENSE`).
